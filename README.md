@@ -2,6 +2,10 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg) ![License](https://img.shields.io/badge/license-ISC-green.svg) ![Node.js](https://img.shields.io/badge/node.js-✓-brightgreen.svg) ![TypeScript](https://img.shields.io/badge/typescript-✓-blue.svg)
 
+<a href="https://glama.ai/mcp/servers/@JojoSlice/README-Gen-MCP-Server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@JojoSlice/README-Gen-MCP-Server/badge" alt="README Generator Server MCP server" />
+</a>
+
 ## 📝 Description
 
 A Model Context Protocol (MCP) server that enables LLMs to automatically analyze project structures and generate comprehensive, well-formatted README files. This server provides intelligent project analysis, technology detection, and README generation capabilities that help developers quickly create professional documentation.
